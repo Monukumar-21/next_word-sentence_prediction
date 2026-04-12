@@ -1,0 +1,35 @@
+data:
+  raw_path: data/raw/sample_corpus.txt
+  processed_dir: data/processed
+  seq_length: 6
+  min_frequency: 1
+  max_vocab_size: 10000
+  validation_split: 0.2
+  random_seed: 42
+
+model:
+  embedding_dim: 128
+  hidden_dim: 128
+  num_layers: 2
+  dropout: 0.2
+
+training:
+  batch_size: 64
+  epochs: 15
+  learning_rate: 0.001
+  weight_decay: 0.00001
+  early_stopping_patience: 3
+  gradient_clip_norm: 1.0
+  use_gpu: true
+  use_amp: true
+  num_workers: 0
+
+inference:
+  default_temperature: 1.0
+  max_words_default: 5
+  max_words_limit: 20
+
+model_types:
+  - rnn
+  - lstm
+  - gru
