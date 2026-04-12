@@ -1,6 +1,14 @@
 {
+  "rnn": {
+    "epochs_ran": 8,
+    "best_val_loss": 5.138887405395508
+  },
   "lstm": {
-    "epochs_ran": 11,
-    "best_val_loss": 5.117452144622803
+    "epochs_ran": 10,
+    "best_val_loss": 5.189184665679932
+  },
+  "gru": {
+    "epochs_ran": 10,
+    "best_val_loss": 5.159366607666016
   }
 }
